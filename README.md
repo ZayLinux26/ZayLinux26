@@ -4,7 +4,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,100:0078D4&height=210&section=header&text=Isaiah%20%22Zay%22%20Herard&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=Identity%20and%20Privileged%20Access%20Engineering&descAlignY=66&descSize=18)
 
-[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0078D4&center=true&vCenter=true&width=720&lines=I+build+identity+systems+in+live+tenants.;Then+I+break+them+on+purpose.;Okta+%2B+Entra+ID+%2B+PIM+%2B+Active+Directory;PAM+Forensic+Analyst+%7C+SC-300+%7C+SC-500+%7C+PMP)](https://github.com/ZayLinux26/iam-analyst-portfolio)
+[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0078D4&center=true&vCenter=true&width=760&lines=I+build+identity+systems+in+live+tenants.;Then+I+break+them+on+purpose.;Azure+IDM+%2B+CyberArk+PAM+%2B+SailPoint+IIQ+%2B+Entra+ID;KPMG+IDM+(Azure)+Automation+Developer+%7C+SC-300+%7C+SC-500+%7C+PMP)](https://github.com/ZayLinux26/meridian-jml-engine)
 
 [![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/isaiah-herard)
 [![Email](./assets/badges/email.svg)](mailto:isaiahherard26@gmail.com)
@@ -17,57 +17,47 @@
 
 ## About me
 
-I'm an identity and privileged access engineer in Chicago, starting as a **PAM Forensic Analyst** in November 2026 and building toward CyberArk PAM engineering.
+I'm an **IDM (Azure) Automation Developer at KPMG** based in Chicago, building enterprise identity automation, privileged access architectures, and verifiable governance controls.
 
-I came to identity through audit. At Giesecke+Devrient I tested logical access controls for PCI-DSS and ISO 27001. At LOG(N) Pacific I worked IAM and PAM engagements on the other side of that table. So I build the way an auditor would check: every control I set up comes with the evidence that proves it works, and every failure gets written down.
+I came to identity through audit and PAM forensics. At Giesecke+Devrient I tested logical access controls for PCI-DSS and ISO 27001, at LOG(N) Pacific I delivered IAM and PAM engagements, and at Fiserv I ran privileged account forensic classification at enterprise scale. So I build the way an auditor would check: every control comes with code, tests, and evidence that proves it works, and every failure gets written down.
 
-This profile is where that work lives. Everything here runs in a real Entra tenant, a real Okta org, and real Active Directory domain controllers.
+Everything on this profile runs in live labs — real **Microsoft Entra ID** tenants, **Active Directory** domain controllers, **Okta**, **CyberArk PAM Self-Hosted 15.0.1**, and **SailPoint IdentityIQ 8.2p1** on RHEL 9.
 
 <div align="center">
 
 [![Projects shipped](./assets/badges/projects-shipped.svg)](https://github.com/ZayLinux26/iam-analyst-portfolio)
 [![Identity providers](./assets/badges/identity-providers.svg)](https://github.com/ZayLinux26/meridian-okta-entra-identity-fabric)
 [![Leaver cutoff](./assets/badges/leaver-cutoff.svg)](https://github.com/ZayLinux26/meridian-okta-entra-identity-fabric)
-[![Users provisioned](./assets/badges/users-provisioned.svg)](https://github.com/ZayLinux26/entra-bulk-provisioning-engine)
+[![Users provisioned](./assets/badges/users-provisioned.svg)](https://github.com/ZayLinux26/sailpoint-iiq-hr-jml-active-directory)
 
 </div>
 
 ---
 
-## Start here
+## Start here: The Meridian IAM & PAM Program
 
-### [Meridian Identity Fabric: Okta + Entra ID Federation with JIT Privileged Access](https://github.com/ZayLinux26/meridian-okta-entra-identity-fabric)
+An end-to-end enterprise identity lab spanning **Azure / Entra ID**, **CyberArk PAM Self-Hosted**, **SailPoint IdentityIQ**, and **AI Agent Identity Governance**.
 
-My capstone. Active Directory owns the person, Okta signs them in, and Entra trusts Okta over SAML 2.0. Admin rights in Entra come only from a time-boxed PIM activation with a ticket number.
-
-- **One AD disable cuts someone off everywhere.** Okta deactivated the user, and Entra disabled the account about 10 seconds later.
-- **Okta's MFA unlocks Entra admin roles.** A federated user activated a PIM role with a phishing-resistant passkey from Okta.
-- **I took Okta down on purpose.** Federated users were locked out, both cloud-only admin paths still worked, and recovery took 10 minutes.
-- **13 things broke along the way,** and the README documents every one. The hardest needed an Okta inline hook I wrote and ran on Cloudflare Workers.
-
----
-
-## Featured work
-
-<div align="center">
-
-<a href="https://github.com/ZayLinux26/meridian-okta-entra-identity-fabric"><img src="./assets/cards/meridian-okta-entra-identity-fabric.svg" alt="meridian-okta-entra-identity-fabric" width="415" /></a>
-<a href="https://github.com/ZayLinux26/meridian-okta-ad-lifecycle"><img src="./assets/cards/meridian-okta-ad-lifecycle.svg" alt="meridian-okta-ad-lifecycle" width="415" /></a>
-<a href="https://github.com/ZayLinux26/iam-role-mining-engine"><img src="./assets/cards/iam-role-mining-engine.svg" alt="iam-role-mining-engine" width="415" /></a>
-<a href="https://github.com/ZayLinux26/aks-pim-jit-access"><img src="./assets/cards/aks-pim-jit-access.svg" alt="aks-pim-jit-access" width="415" /></a>
-<a href="https://github.com/ZayLinux26/meridian-jml-engine"><img src="./assets/cards/meridian-jml-engine.svg" alt="meridian-jml-engine" width="415" /></a>
-<a href="https://github.com/ZayLinux26/entra-phishing-resistant-mfa"><img src="./assets/cards/entra-phishing-resistant-mfa.svg" alt="entra-phishing-resistant-mfa" width="415" /></a>
-
-</div>
-
+### Azure IDM, Entra & Hybrid Lifecycle
 | Project | What it proves |
 |---|---|
-| [**meridian-okta-entra-identity-fabric**](https://github.com/ZayLinux26/meridian-okta-entra-identity-fabric) | Okta federated into Entra over SAML, Okta to Entra provisioning, JIT admin with PIM, and a timed outage drill |
-| [**meridian-okta-ad-lifecycle**](https://github.com/ZayLinux26/meridian-okta-ad-lifecycle) | Okta's import let a terminated user stay active. My fix contains a leaver in Okta in 1.3 seconds. |
-| [**iam-role-mining-engine**](https://github.com/ZayLinux26/iam-role-mining-engine) | Mined roles from 1,000 synthetic identities. Role discovery F1 0.923, SoD detection 1.0 precision and recall. |
-| [**aks-pim-jit-access**](https://github.com/ZayLinux26/aks-pim-jit-access) | No standing cluster-admin on Kubernetes. One hour of access with MFA, approval, and a ticket. |
-| [**meridian-jml-engine**](https://github.com/ZayLinux26/meridian-jml-engine) | An HR feed drives joiner, mover, and leaver changes into AD and Entra, with containment first |
-| [**entra-phishing-resistant-mfa**](https://github.com/ZayLinux26/entra-phishing-resistant-mfa) | Passkeys and Windows Hello enforced through a custom authentication strength, tested against real sign-ins |
+| [**meridian-jml-engine**](https://github.com/ZayLinux26/meridian-jml-engine) | PowerShell 7 + Microsoft Graph JML engine for hybrid AD and Entra ID — idempotent, rollback-safe, leaver-first containment, with CI |
+| [**meridian-okta-entra-identity-fabric**](https://github.com/ZayLinux26/meridian-okta-entra-identity-fabric) | Okta federated into Entra over SAML 2.0, JIT admin via PIM, timed outage drill, and 13 documented break/fixes |
+| [**aks-pim-jit-access**](https://github.com/ZayLinux26/aks-pim-jit-access) | Zero standing cluster-admin on AKS — one-hour Entra PIM elevation with MFA, approval, and hard expiry |
+| [**iam-azure-key-vault-secrets-governance**](https://github.com/ZayLinux26/iam-azure-key-vault-secrets-governance) | Azure RBAC data-plane least privilege for Key Vault with PIM JIT crypto access and native key rotation |
+
+### CyberArk PAM Self-Hosted
+| Project | What it proves |
+|---|---|
+| [**cyberark-self-hosted-pam-install**](https://github.com/ZayLinux26/cyberark-self-hosted-pam-install) | CyberArk PAM 15.0.1 built from scratch (Vault, PVWA, CPM, PSM, replicating DR Vault, enterprise CA cert) on nested Hyper-V in Azure with 9 documented fixes |
+| [**cyberark-safes-rbac-rest-onboarding**](https://github.com/ZayLinux26/cyberark-safes-rbac-rest-onboarding) | Tiered Safes, LDAP RBAC, CSV-to-REST bulk onboarding, CPM reconcile break/fix, Jira alerts on CPM failure, and Entra SAML SSO + MFA |
+
+### SailPoint IdentityIQ & Non-Human / AI Agent Identity
+| Project | What it proves |
+|---|---|
+| [**sailpoint-iiq-hr-jml-active-directory**](https://github.com/ZayLinux26/sailpoint-iiq-hr-jml-active-directory) | SailPoint IIQ 8.2p1 on RHEL 9 driving 5,039 authoritative HR identities into 4,922 AD accounts, with 14 real failures and fixes |
+| [**agent-identity-control-plane**](https://github.com/ZayLinux26/agent-identity-control-plane) | Identity, delegated OAuth 2.1 token exchange, MCP resource server, and policy-as-code governance for AI agents as first-class non-human identities |
+| [**meridian-okta-ad-lifecycle**](https://github.com/ZayLinux26/meridian-okta-ad-lifecycle) | Closed an Okta AD import leaver gap — cuts off terminated identities in 1.3 seconds |
 
 [![See all projects](./assets/badges/see-all-projects.svg)](https://github.com/ZayLinux26/iam-analyst-portfolio)
 
@@ -95,6 +85,7 @@ Things I found by building, that the vendor docs don't put up front.
 ![Microsoft Entra ID](./assets/badges/microsoft-entra-id.svg)
 ![Entra PIM](./assets/badges/entra-pim.svg)
 ![Conditional Access](./assets/badges/conditional-access.svg)
+![CyberArk](./assets/badges/cyberark.svg)
 ![Okta](./assets/badges/okta.svg)
 ![Active Directory](./assets/badges/active-directory.svg)
 ![Keycloak](./assets/badges/keycloak.svg)
@@ -108,12 +99,13 @@ Things I found by building, that the vendor docs don't put up front.
 ![RHEL](./assets/badges/rhel.svg)
 ![Cloudflare Workers](./assets/badges/cloudflare-workers.svg)
 
-**Studying now**
+*Also built in live labs:* SailPoint IdentityIQ 8.2p1 (BeanShell, HR JML, AD provisioning) · OAuth 2.1 / MCP AI Agent Identity Governance · CyberArk PVWA REST API
 
-![CyberArk](./assets/badges/cyberark.svg)
-![Cisco](./assets/badges/cisco.svg)
+**Expanding next**
+
 ![Ansible](./assets/badges/ansible.svg)
 ![OpenShift](./assets/badges/openshift.svg)
+![Cisco](./assets/badges/cisco.svg)
 
 **Controls I map every project to**
 
@@ -154,13 +146,13 @@ Things I found by building, that the vendor docs don't put up front.
 
 ```mermaid
 flowchart TB
-    U(["User or admin"]) --> ID["Identity<br/>Entra ID, Okta, AD<br/>who you are"]
-    ID --> PAM["Privileged access<br/>PIM, CyberArk<br/>what you can touch, and for how long"]
+    U(["User, workload, or AI agent"]) --> ID["Identity & Governance<br/>Entra ID, SailPoint IIQ, Okta, AD<br/>who you are and why you have access"]
+    ID --> PAM["Privileged Access<br/>CyberArk PAM, Entra PIM, Azure RBAC<br/>what you can touch, and for how long"]
     PAM --> INFRA["Infrastructure<br/>Azure, RHEL, Kubernetes<br/>where it actually runs"]
-    INFRA -. "audit evidence" .-> AUD["Logs and controls<br/>NIST, HIPAA, PCI, SOX"]
+    INFRA -. "verifiable evidence" .-> AUD["Logs and policy-as-code<br/>NIST, HIPAA, PCI, SOX, ISO 27001"]
 ```
 
-Identity is the perimeter. PAM is the safe inside. Linux is the floor the safe sits on. If you can't operate all three together, you can't actually secure the enterprise.
+Identity is the perimeter. PAM is the safe inside. Linux is the floor the safe sits on. If you can't automate and verify all three together, you can't actually secure the enterprise.
 
 ---
 
@@ -168,10 +160,10 @@ Identity is the perimeter. PAM is the safe inside. Linux is the floor the safe s
 
 | | |
 |---|---|
-| **Starting** | PAM Forensic Analyst, November 2026 |
-| **Studying** | CyberArk Defender, then Sentry, both by the end of 2026 |
-| **Building** | A SOX and PCI-DSS identity engagement, and Project 10: access reviews scored against a seeded anomaly manifest |
-| **Next** | Identity governance for AI agents: an agent registry, delegated OAuth, and auto-revoke when an agent drifts out of policy |
+| **Role** | IDM (Azure) Automation Developer at KPMG |
+| **Building** | `azure-entra-idm-accelerator`, `azure-enterprise-rbac-framework`, and the live SailPoint IIQ ↔ CyberArk SCIM bridge in `meridian-pam-program` |
+| **Studying** | Palo Alto Networks PAM Self-Hosted Analyst (`PAM-SH-Analyst`, formerly CyberArk Defender) |
+| **Recently shipped** | CyberArk PAM 15.0.1 DR Vault lab, SailPoint IIQ 8.2p1 (5,039 identities → 4,922 AD accounts), and `agent-identity-control-plane` |
 
 ---
 
@@ -190,9 +182,7 @@ Identity is the perimeter. PAM is the safe inside. Linux is the floor the safe s
 
 ## Let's talk
 
-Hiring for identity or privileged access? Working through an Okta, Entra, or PAM problem? Or just following along? I'd like to hear from you.
-
-**Open to:** remote IAM and PAM engineering roles and contracts, identity governance, and roles that sponsor a security clearance.
+Working through an Azure IDM, Entra, CyberArk PAM, or SailPoint IdentityIQ architecture problem — or just following along with the Meridian labs? I'd love to connect.
 
 [![Connect on LinkedIn](./assets/badges/connect-on-linkedin.svg)](https://www.linkedin.com/in/isaiah-herard)
 [![Email me](./assets/badges/email.svg)](mailto:isaiahherard26@gmail.com)
