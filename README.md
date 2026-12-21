@@ -17,9 +17,9 @@
 
 ## About me
 
-I'm an **IDM (Azure) Automation Developer at KPMG** based in Chicago, building enterprise identity automation, privileged access architectures, and verifiable governance controls.
+I'm an **PAM Forensic Analyst at Fiserv** based in Chicago, building enterprise identity automation, privileged access architectures, and verifiable governance controls.
 
-I came to identity through audit and PAM forensics. At Giesecke+Devrient I tested logical access controls for PCI-DSS and ISO 27001, at LOG(N) Pacific I delivered IAM and PAM engagements, and at Fiserv I ran privileged account forensic classification at enterprise scale. So I build the way an auditor would check: every control comes with code, tests, and evidence that proves it works, and every failure gets written down.
+I came to identity through audit and PAM forensics. At Giesecke+Devrient I tested logical access controls for PCI-DSS and ISO 27001, at LOG(N) Pacific I delivered IAM and PAM engagements, and at Fiserv I ran privileged account forensic classification at enterprise scale. So I build the way an auditor would check: every control comes with code, tests, and evidence that proves it works, and every failure gets written down. At KPMG I build automated Identity and Access Management (IAM) solutions to streamline provisioning, governance, and enterprise security within a Microsoft Azure (Entra ID) environment.
 
 Everything on this profile runs in live labs — real **Microsoft Entra ID** tenants, **Active Directory** domain controllers, **Okta**, **CyberArk PAM Self-Hosted 15.0.1**, and **SailPoint IdentityIQ 8.2p1** on RHEL 9.
 
